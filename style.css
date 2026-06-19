@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 
 h1 { color: blue; font-size: 36px; text-align: center; }
 th { background-color: yellow; color: black; font-weight: bold; }
 td { padding: 10px; border: 1px solid black; }
+=======
+td { text-align: center; background-color: #f0f0f0; }
+h1 { color: blue; font-size: 36px; text-align: center; }
+th { background-color: yellow; color: black; font-weight: bold; }
+>>>>>>> change-td-2
