@@ -4,3 +4,10 @@ p {color: navy;text-align:center; color: blue}
 
 th {background-color: lightrgray; font-size:18px;}
 
+footer a {
+    text-decoration: none;
+    color: #0066cc;
+}
+footer a:hover {
+    color: #ff0000;
+}
